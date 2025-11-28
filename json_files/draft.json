@@ -1,0 +1,68 @@
+{
+    "questions":[
+        {"A": 
+            {"question": "____ is the new stage of human cultural development after the Stone Age",
+            "answer": ["Civilisation"]},
+        "B": {"question": "Civilisation is the new stage of ____ after the Stone Age",
+            "answer": ["human cultural development"]},
+        "alt": true},
+
+        {"A":
+            {"question": "The emergence of ____ and ____ should be the two most important things",
+            "answer": ["writing", "cities"]},
+        "B":
+            {"question": "The ____ of writing and cities should be the two most important things",
+            "answer": ["emergence"]},
+        "alt": true},
+
+        {"question": "People participated in ____ and traded with other people",
+         "answer": ["commercial activities"]},
+
+        {"A":
+            {"question": "Water ____ at any temperature",
+            "answer": ["evaporates"]},
+        "B":
+            {"question": "Water evaporates at ____ (fill in temperature)",
+            "answer": ["any temperature"]},
+        "alt": true},
+
+       {"question": "____ and ____ emotions are the two types of emotions",
+         "answer": ["Positive", "negative"]},
+
+        {"A":
+            {"question": "You need to use ____ to perform sedimentation",
+            "answer": ["alum"]},
+        "B":
+            {"question": "You need to use alum to perform ____",
+            "answer": ["sedimentation"]},
+        "alt": true},
+
+        {"A":
+            {"question": "Water ____ to form clouds",
+            "answer": ["condenses"]},
+        "B":
+            {"question": "Water condenses to form ____",
+            "answer": ["clouds"]},
+        "alt": true},
+
+        {"A":
+            {"question": "The media is ____",
+            "answer": ["channels of communication"]},
+        "B":
+            {"question": "____ is channels of communication",
+            "answer": ["The media"]},
+        "alt": true},
+
+        {"A":
+            {"question": "Life planning is a ____ and ____ procsess",
+            "answer": ["continuous", "lifelong"]},
+        "B":
+            {"question": "____ is a continuous and lifelong process",
+            "answer": ["Life planning"]},
+        "alt": true},
+
+        {"question": "Tourism brings ____ benefits (4 possible answers)",
+         "answer": ["economic/social/environmental/cultural"]}
+
+    ]
+}

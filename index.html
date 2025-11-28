@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>HLC Revision Website</title>
+        <link rel="stylesheet" href="style.css">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+
+        <h1>Ho Lap College Revision Website</h1>
+
+        <div id="quizPart">
+            <div id="questionsDiv">
+            
+            </div>
+
+            <div id="blanksIndex">
+
+            </div>
+
+            <div id="blanksDiv">
+
+            </div>
+
+            <div id="answersDiv">
+
+            </div>
+        </div>
+
+        <div id="checkAnswer">
+            <img src="Icons/check.svg" alt="" class="checkAnswerIcons" draggable="true" id="check">
+            <img src="Icons/cross.svg" alt="" class="checkAnswerIcons" draggable="true" id="cross">
+            <img src="Icons/questionMarkWhite.svg" class="questionMark">
+            <div class="detail">This is the marking scheme. You may drag the icons to the textboxs to mark your answers.</div>
+        </div>
+
+        <button id="submit" onclick="generateAnswers()">Submit</button>
+                
+        <div id="settings">
+            <div id="questionType">
+                
+                <form id="form" onsubmit="return false;">
+                    <input type="radio" id="variantA" name="questionType" checked>
+                    <label>A</label>
+                    <input type="radio" id="variantB" name="questionType">
+                    <label>B</label>
+                    <input type="radio" id="variantBoth" name="questionType">
+                    <label>Both</label>
+
+                    <input type="number" id="numOfQuestions" placeholder="#" min="1">
+                    <button id="generateType">Generate questions</button>
+                </form>
+
+                <img src="Icons/questionMarkWhite.svg" class="questionMark">
+                <div class="detail">There are two questions types for most questions. A focuses on what a concept is called. B focuses on what a concept does. You can choose to only focus on A or B questions, as well as both. Note that questions will not be repeated if either type already appeared once.</div>
+
+            </div>
+
+            <div id="switchMode">
+                <input type="radio" id="darkMode" name="mode" checked onchange="switchMode()">
+                <label>Dark (Default)</label>
+                <input type="radio" id="lightMode" name="mode" onchange="switchMode()">
+                <label>Light</label>
+            </div>
+        </div>
+        
+        <script src="script.js"></script>
+    </body>
+</html>

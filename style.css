@@ -1,0 +1,96 @@
+body {
+    background-color: rgb(26, 26, 30);
+    font-family: "Roboto";
+    color: white;
+    margin-left: 50px;
+    margin-top: 50px;
+
+    input::-webkit-outer-spin-button,
+    input::-webkit-inner-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+    }
+}
+
+input {
+    font-family: "Roboto";
+}
+
+#switchMode, #questionType {
+    position: fixed;
+}
+
+#switchMode {
+    right: 15px;
+    bottom: 15px;
+}
+
+#questionType {
+    right: 15px;
+    top: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#answersDiv, #blanksDiv, #blanksIndex {
+    display: inline-block;
+    margin-top: 25px;
+    margin-left: 25px;
+}
+
+#submit{
+    display: block;
+}
+
+.test {
+    display: flex;
+    margin-bottom: 16px;
+    margin-right: 16px;
+}
+
+#questionsDiv {
+    margin-bottom: 50px;
+    width: 650px;
+    display: inline-block;
+}
+
+.checkAnswerIcons {
+    width: 50px;
+    height: 50px;
+}
+
+#checkAnswer {
+    display: none;
+}
+
+.questionMark {
+    width: 35px;
+    height: 35px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.detail {
+    display: none;
+    font-size: 10px;
+    width: 375px;
+}
+
+.questionMark:hover + .detail {
+    display: block;
+}
+
+label {
+    margin-right: 5px;
+}
+
+#numOfQuestions {
+    width: 25px;
+    margin-right: 10px;
+    
+}
+
+#quizPart {
+    margin-top: 50px;
+}
